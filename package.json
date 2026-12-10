@@ -11,6 +11,6 @@
     "e2e": "node tools/e2e.js"
   },
   "dependencies": {
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   }
 }
